@@ -3,7 +3,7 @@ Welcome to the data-description wiki!
 
 | Indicator  | Variations | Description | Categories | Mother data set | API
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 'precipitation_bsl' | 'precipitation_fcr'<br>'precipitation_ftr'  |
+| precipitation_bsl | precipitation_fcr<br>precipitation_ftr  | Values for precipitation for each month of the year presented in (mm) in three groups: baseline, forecast and future. | nA | CHRPS | YES |
 | Content Cell  | Content Cell  |
 
 
