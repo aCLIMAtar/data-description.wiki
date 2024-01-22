@@ -3,8 +3,7 @@ Welcome to the data-description wiki!
 
 | Indicator  | Variations | Description | Categories | Mother data set | API
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| precipitation_bsl | precipitation_fcr
-precipitation_ftr  |
+| 'precipitation_bsl' | 'precipitation_fcr'<br>'precipitation_ftr'  |
 | Content Cell  | Content Cell  |
 
 
