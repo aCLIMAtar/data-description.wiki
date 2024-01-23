@@ -31,7 +31,7 @@ CHIRPS (https://www.chc.ucsb.edu/data/chirps ) | 1990-2022 | 2023-2025 | 2026-20
 CHIRTS (https://www.chc.ucsb.edu/data/chirtsdaily ) | 1995-2014 | 2023-2025 | 2026-2055 | CMIP6: SSP 5-5.85
 Global Aridity and PET Database (https://csidotinfo.wordpress.com/data/global-aridity-and-pet-database/ ) | 1950-2000 | nA | nA | nA
 Adaptation Atlas (https://adaptationatlas.cgiar.org/catalog ) | 1995-2014 | nA | 2026-2055 | CMIP6: SSP 5-5.85
-WorldClim (https://www.worldclim.org/ ) | 1970-2000 |   | 2020-2049 & 2040-2069 | Cocoa & coffee: CMIP5: RCP 6.0tea: CMIP6: SSP 3-7.0
+WorldClim (https://www.worldclim.org/ ) | 1970-2000 |   | 2020-2049 & 2040-2069 | Cocoa & coffee: CMIP5: RCP 6.0 <br> tea: CMIP6: SSP 3-7.0
 Curateted GPS location dataset for crop of interest*for cocoa in Ghana: see also Bunn et al. (2019)* | nA | nA | nA | nA
 
 
