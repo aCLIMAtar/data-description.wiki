@@ -3,8 +3,7 @@ Welcome to the data-description wiki, describing the variables used in adaptatio
 # FOR: aCLIMAtar- AFRICA
 Version: 20230118 - V0.1
 
-*Description: All data is in table format with xy coordinates and can be converted in raster format if needed.*
-**Depending on the size of your screen, you may need to scroll left/right to see all columns of the table.**
+*Description: All data is in table format with xy coordinates and can be converted in raster format if needed.<br> Depending on the size of your screen, you may need to scroll left/right to see all columns of the table.*
 Indicator | Variations | Description | Categories | Mother data set | Comment | API?
 -- | -- | -- | -- | -- | -- | --
 precipitation_bsl | precipitation_fcr<br> precipitation_ftr | Values for precipitation for each month of the year presented in (mm) in three groups: baseline, forecast and future. | nA | CHIRPS | nA | YES
